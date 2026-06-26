@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Chico - Realtime AI Engineer',
     description: 'Building conversational AI and real-time voice experiences',
-    creator: '@chicogongx',
+    creator: '@chicogong',
     images: ['/og-image.svg'],
   },
   robots: {

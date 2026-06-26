@@ -5,7 +5,7 @@ export const profile = {
   location: 'Beijing, China',
   bio: 'Building conversational AI and real-time voice experiences that let people talk to software as naturally as they talk to each other.',
   github: 'chicogong',
-  twitter: 'chicogongx',
+  twitter: 'chicogong',
   email: 'chicogong@tencent.com',
 }
 
@@ -62,7 +62,7 @@ export const projects = [
 
 export const links = [
   { name: 'GitHub', url: 'https://github.com/chicogong' },
-  { name: 'X', url: 'https://x.com/chicogongx' },
+  { name: 'X', url: 'https://x.com/chicogong' },
   { name: 'Email', url: 'mailto:chicogong@tencent.com' },
 ]
 
