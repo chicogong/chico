@@ -31,6 +31,13 @@ export const skills = [
 
 export const projects = [
   {
+    name: 'Aimake Universe',
+    desc: 'Local-first, ad-free interactive learning universe with 6 planets for kids',
+    url: 'https://aimake.cc',
+    github: null,
+    tags: ['Next.js 15', 'Local-first', 'Education'],
+  },
+  {
     name: 'Realtime AI',
     desc: 'WebSocket-based real-time voice conversation platform',
     url: 'https://realtime-ai.chat',
@@ -64,6 +71,7 @@ export const links = [
   { name: 'GitHub', url: 'https://github.com/chicogong' },
   { name: 'X', url: 'https://x.com/chicogong' },
   { name: 'Email', url: 'mailto:chicogong@tencent.com' },
+  { name: 'Blog', url: 'https://blog.aimake.cc/' },
 ]
 
 export const articles = [

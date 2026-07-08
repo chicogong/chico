@@ -12,11 +12,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://chico.aimake.cc'),
   title: {
-    default: 'Chico - Realtime AI Engineer',
+    default: 'Chico - Full-Stack AI Engineer',
     template: '%s | Chico'
   },
-  description: 'Building conversational AI and real-time voice experiences. Realtime AI Engineer at Tencent, working on WebRTC, voice AI, and real-time communication technologies.',
-  keywords: ['Chico', 'Realtime AI', 'Voice AI', 'WebRTC', 'Tencent', 'AI Engineer', 'Conversational AI', 'Real-time Communication', 'WebSocket', 'AI Voice', 'Beijing'],
+  description: 'Building Next-Gen AI Retrieval Engines, Big Data infrastructures, and Real-time Voice AI experiences that let people interact with software naturally.',
+  keywords: ['Chico', 'Full-Stack AI Engineer', 'AI Retrieval', 'Big Data', 'Next.js', 'Voice AI', 'WebRTC', 'Tencent', 'AI Engineer', 'Conversational AI', 'Real-time Communication'],
   authors: [{ name: 'Chico', url: 'https://chico.aimake.cc' }],
   creator: 'Chico',
   publisher: 'Chico',
@@ -37,22 +37,22 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'zh_CN',
     url: 'https://chico.aimake.cc',
-    title: 'Chico - Realtime AI Engineer',
-    description: 'Building conversational AI and real-time voice experiences. Working on WebRTC, voice AI, and real-time communication at Tencent.',
+    title: 'Chico - Full-Stack AI Engineer',
+    description: 'Building Next-Gen AI Retrieval Engines, Big Data infrastructures, and Real-time Voice AI experiences.',
     siteName: 'Chico Portfolio',
     images: [
       {
         url: '/og-image.svg',
         width: 1200,
         height: 630,
-        alt: 'Chico - Realtime AI Engineer',
+        alt: 'Chico - Full-Stack AI Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Chico - Realtime AI Engineer',
-    description: 'Building conversational AI and real-time voice experiences',
+    title: 'Chico - Full-Stack AI Engineer',
+    description: 'Building Next-Gen AI Retrieval Engines, Big Data infrastructures, and Real-time Voice AI experiences.',
     creator: '@chicogong',
     images: ['/og-image.svg'],
   },
