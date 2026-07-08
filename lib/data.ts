@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Chico',
-  role: 'Realtime AI Engineer',
+  role: 'Full-Stack AI Engineer',
   company: 'Tencent',
   location: 'Beijing, China',
   bio: 'Building conversational AI and real-time voice experiences that let people talk to software as naturally as they talk to each other.',
@@ -82,9 +82,21 @@ export const articles = [
 export const experience = [
   {
     company: 'Tencent',
-    role: 'Realtime AI Engineer',
-    period: '2022 - Present',
-    description: 'Building real-time voice AI and conversational experiences. Specializing in advanced AI Voice technologies, Neural Audio Synthesis, and end-to-end speech interaction systems.',
+    role: 'Full-Stack AI Engineer',
+    period: '2026 - Present',
+    description: 'Focusing on Big Data AI Retrieval, AI-native infrastructure, and comprehensive Full-Stack product ecosystems.',
+  },
+  {
+    company: 'Tencent',
+    role: 'Voice AI & Full-Stack AI Engineer',
+    period: '2024 - 2026',
+    description: 'Building real-time voice AI and conversational applications. Specializing in advanced AI Voice technologies, Neural Audio Synthesis, and end-to-end speech interaction systems.',
+  },
+  {
+    company: 'Tencent',
+    role: 'Audio & Video Engineer',
+    period: '2022 - 2024',
+    description: 'Developed and optimized real-time communication (RTC) systems and low-latency audio/video streaming infrastructure.',
   },
   {
     company: 'University',
