@@ -20,7 +20,7 @@
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent;
+    color: #1d4ed8;
   }
 
   .fade-in {

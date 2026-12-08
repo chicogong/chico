@@ -2,9 +2,9 @@ import { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Chico - Realtime AI Engineer',
-    short_name: 'Chico',
-    description: 'Building conversational AI and real-time voice experiences',
+    name: 'Chico Gong — Voice AI, Knowledge Agents & Indie Products',
+    short_name: 'Chico Gong',
+    description: 'Voice AI, Knowledge Agents, and independent products by Chico Gong',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',

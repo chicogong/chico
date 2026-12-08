@@ -11,7 +11,7 @@ export default function NotFound() {
 
       <div className="relative z-10 max-w-2xl mx-auto px-6 text-center">
         <div className="mb-8 fade-in">
-          <h1 className="text-8xl md:text-9xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-600 mb-4">
+          <h1 className="text-8xl md:text-9xl font-bold text-blue-600 mb-4">
             404
           </h1>
           <h2 className="text-2xl md:text-3xl font-bold text-neutral-900 mb-4">

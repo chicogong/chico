@@ -11,7 +11,9 @@ export default function Home() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': 'https://chico.aimake.cc/#person',
     name: profile.name,
+    alternateName: ['Haoran Gong', '宫浩然', 'Chico', 'chicogong'],
     jobTitle: profile.role,
     worksFor: {
       '@type': 'Organization',
@@ -22,16 +24,19 @@ export default function Home() {
       addressLocality: 'Beijing',
       addressCountry: 'CN',
     },
-    email: profile.email,
+    email: `mailto:${profile.email}`,
     url: 'https://chico.aimake.cc',
     sameAs: [
+      'https://chico.aimake.cc',
+      'https://blog.aimake.cc',
+      'https://books.aimake.cc',
       `https://github.com/${profile.github}`,
       `https://x.com/${profile.twitter}`,
+      'https://realtime-ai.chat',
     ],
     description: profile.bio,
     knowsAbout: skills.map(skill => skill.name),
   }
-
   return (
     <>
       <script

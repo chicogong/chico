@@ -11,10 +11,10 @@ export function TechStack() {
   }, {} as Record<string, string[]>)
 
   const categoryColors: Record<string, string> = {
-    'Core': 'from-blue-500 to-cyan-500',
-    'Frontend': 'from-purple-500 to-pink-500',
-    'Backend': 'from-green-500 to-emerald-500',
-    'AI': 'from-orange-500 to-red-500',
+    'Core': 'text-blue-600',
+    'Frontend': 'text-purple-600',
+    'Backend': 'text-emerald-600',
+    'AI': 'text-orange-600',
   }
 
   return (
@@ -31,7 +31,7 @@ export function TechStack() {
             className="p-5 rounded-2xl bg-white/50 backdrop-blur-sm border border-neutral-100 hover:border-neutral-200 hover:shadow-sm transition-all"
             style={{ animationDelay: `${200 + idx * 100}ms` }}
           >
-            <h3 className={`text-xs font-bold uppercase tracking-wider mb-4 text-transparent bg-clip-text bg-gradient-to-r ${categoryColors[category] || 'from-gray-600 to-gray-800'}`}>
+            <h3 className={`text-xs font-bold uppercase tracking-wider mb-4 ${categoryColors[category] || 'text-neutral-700'}`}>
               {category}
             </h3>
             <div className="flex flex-wrap gap-2">

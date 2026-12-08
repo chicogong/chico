@@ -39,15 +39,15 @@ export function GitHubStats() {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
       <div className="p-5 rounded-xl bg-white/60 backdrop-blur-sm border border-neutral-200 hover:shadow-md transition-all">
-        <div className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-600 mb-1">{stats?.repos || 0}</div>
+        <div className="text-3xl font-bold text-blue-600 mb-1">{stats?.repos || 0}</div>
         <div className="text-sm text-neutral-600">Repositories</div>
       </div>
       <div className="p-5 rounded-xl bg-white/60 backdrop-blur-sm border border-neutral-200 hover:shadow-md transition-all">
-        <div className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-pink-600 mb-1">1K+</div>
+        <div className="text-3xl font-bold text-purple-600 mb-1">1K+</div>
         <div className="text-sm text-neutral-600">Contributions</div>
       </div>
       <div className="p-5 rounded-xl bg-white/60 backdrop-blur-sm border border-neutral-200 hover:shadow-md transition-all">
-        <div className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-red-600 mb-1">{stats?.stars || 0}</div>
+        <div className="text-3xl font-bold text-orange-600 mb-1">{stats?.stars || 0}</div>
         <div className="text-sm text-neutral-600">Stars Earned</div>
       </div>
     </div>
