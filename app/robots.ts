@@ -7,6 +7,5 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: [],
     },
-    sitemap: 'https://chico-lac.vercel.app/sitemap.xml',
   }
 }
