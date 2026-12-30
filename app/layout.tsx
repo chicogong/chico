@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     siteName: 'Chico Gong',
     images: [
       {
-        url: '/og-image.svg',
+        url: 'https://chico.aimake.cc/og-soft.jpg',
         width: 1200,
         height: 630,
         alt: 'Chico Gong — Voice AI, Knowledge Agents & Indie Products',
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     title: 'Chico Gong — Voice AI, Knowledge Agents & Indie Products',
     description: 'Working on Voice AI, Knowledge Agents, and independent products.',
     creator: '@chicogong',
-    images: ['/og-image.svg'],
+    images: ['https://chico.aimake.cc/og-soft.jpg'],
   },
   robots: {
     index: false,
